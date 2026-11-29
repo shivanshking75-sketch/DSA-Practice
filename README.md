@@ -401,6 +401,7 @@
 | [3388-count-beautiful-splits-in-an-array](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3388-count-beautiful-splits-in-an-array) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3452-sum-of-good-numbers](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3452-sum-of-good-numbers) |
 | [3457-eat-pizzas](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3457-eat-pizzas) |
 | [3483-unique-3-digit-even-numbers](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3483-unique-3-digit-even-numbers) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
