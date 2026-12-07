@@ -296,6 +296,7 @@
 | [0327-count-of-range-sum](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0327-count-of-range-sum) |
 | [0330-patching-array](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0330-patching-array) |
 | [0334-increasing-triplet-subsequence](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0334-increasing-triplet-subsequence) |
+| [0335-self-crossing](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0335-self-crossing) |
 | [0336-palindrome-pairs](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0336-palindrome-pairs) |
 | [0376-wiggle-subsequence](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0376-wiggle-subsequence) |
 | [0391-perfect-rectangle](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0391-perfect-rectangle) |
@@ -700,6 +701,7 @@
 | [0273-integer-to-english-words](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0273-integer-to-english-words) |
 | [0282-expression-add-operators](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0282-expression-add-operators) |
 | [0313-super-ugly-number](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0313-super-ugly-number) |
+| [0335-self-crossing](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0335-self-crossing) |
 | [0365-water-and-jug-problem](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0365-water-and-jug-problem) |
 | [0371-sum-of-two-integers](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0371-sum-of-two-integers) |
 | [0372-super-pow](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0372-super-pow) |
@@ -901,6 +903,7 @@
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0149-max-points-on-a-line) |
 | [0223-rectangle-area](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0223-rectangle-area) |
+| [0335-self-crossing](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0335-self-crossing) |
 | [0391-perfect-rectangle](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0391-perfect-rectangle) |
 | [0478-generate-random-point-in-a-circle](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0478-generate-random-point-in-a-circle) |
 | [0587-erect-the-fence](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0587-erect-the-fence) |
