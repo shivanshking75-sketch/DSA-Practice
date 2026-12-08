@@ -760,6 +760,7 @@
 | [2235-add-two-integers](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2235-add-two-integers) |
 | [2409-count-days-spent-together](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2409-count-days-spent-together) |
 | [2549-count-distinct-numbers-on-board](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2549-count-distinct-numbers-on-board) |
+| [2579-count-total-number-of-colored-cells](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2579-count-total-number-of-colored-cells) |
 | [2591-distribute-money-to-maximum-children](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2591-distribute-money-to-maximum-children) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3360-stone-removal-game](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3360-stone-removal-game) |
