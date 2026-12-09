@@ -227,6 +227,7 @@
 | [0705-design-hashset](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0705-design-hashset) |
 | [0911-online-election](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0911-online-election) |
 | [1352-product-of-the-last-k-numbers](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/1352-product-of-the-last-k-numbers) |
+| [1845-seat-reservation-manager](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/1845-seat-reservation-manager) |
 | [1993-operations-on-tree](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/1993-operations-on-tree) |
 ## Binary Tree
 |  |
@@ -1029,6 +1030,7 @@
 | [1425-constrained-subsequence-sum](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/1425-constrained-subsequence-sum) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [1845-seat-reservation-manager](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/1845-seat-reservation-manager) |
 | [1882-process-tasks-using-servers](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/1882-process-tasks-using-servers) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2333-minimum-sum-of-squared-difference) |
