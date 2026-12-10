@@ -303,6 +303,7 @@
 | [0334-increasing-triplet-subsequence](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0334-increasing-triplet-subsequence) |
 | [0335-self-crossing](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0335-self-crossing) |
 | [0336-palindrome-pairs](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0336-palindrome-pairs) |
+| [0354-russian-doll-envelopes](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0354-russian-doll-envelopes) |
 | [0376-wiggle-subsequence](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0376-wiggle-subsequence) |
 | [0391-perfect-rectangle](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0391-perfect-rectangle) |
 | [0393-utf-8-validation](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0393-utf-8-validation) |
@@ -539,6 +540,7 @@
 | [0315-count-of-smaller-numbers-after-self](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0327-count-of-range-sum](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0327-count-of-range-sum) |
 | [0352-data-stream-as-disjoint-intervals](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0352-data-stream-as-disjoint-intervals) |
+| [0354-russian-doll-envelopes](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0354-russian-doll-envelopes) |
 | [0400-nth-digit](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0400-nth-digit) |
 | [0410-split-array-largest-sum](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0410-split-array-largest-sum) |
 | [0483-smallest-good-base](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0483-smallest-good-base) |
@@ -649,6 +651,7 @@
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0300-longest-increasing-subsequence) |
 | [0334-increasing-triplet-subsequence](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0334-increasing-triplet-subsequence) |
+| [0354-russian-doll-envelopes](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0354-russian-doll-envelopes) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -665,6 +668,7 @@
 | [0312-burst-balloons](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0312-burst-balloons) |
 | [0313-super-ugly-number](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0313-super-ugly-number) |
 | [0322-coin-change](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0322-coin-change) |
+| [0354-russian-doll-envelopes](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0354-russian-doll-envelopes) |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0375-guess-number-higher-or-lower-ii) |
 | [0376-wiggle-subsequence](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0376-wiggle-subsequence) |
 | [0392-is-subsequence](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0392-is-subsequence) |
@@ -844,6 +848,7 @@
 | [0179-largest-number](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0179-largest-number) |
 | [0218-the-skyline-problem](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0218-the-skyline-problem) |
 | [0295-find-median-from-data-stream](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0295-find-median-from-data-stream) |
+| [0354-russian-doll-envelopes](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0354-russian-doll-envelopes) |
 | [0414-third-maximum-number](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0414-third-maximum-number) |
 | [0451-sort-characters-by-frequency](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0451-sort-characters-by-frequency) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
