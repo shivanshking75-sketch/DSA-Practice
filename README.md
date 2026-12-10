@@ -408,6 +408,7 @@
 | [2202-maximize-the-topmost-element-after-k-moves](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2202-maximize-the-topmost-element-after-k-moves) |
 | [2256-minimum-average-difference](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2295-replace-elements-in-an-array](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2549-count-distinct-numbers-on-board](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2549-count-distinct-numbers-on-board) |
@@ -506,6 +507,7 @@
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1993-operations-on-tree](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/1993-operations-on-tree) |
 | [1995-count-special-quadruplets](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/1995-count-special-quadruplets) |
+| [2295-replace-elements-in-an-array](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2301-match-substring-after-replacement) |
 | [2549-count-distinct-numbers-on-board](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2549-count-distinct-numbers-on-board) |
 | [2747-count-zero-request-servers](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2747-count-zero-request-servers) |
@@ -1094,6 +1096,7 @@
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/1945-sum-of-digits-of-string-after-convert) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [2549-count-distinct-numbers-on-board](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2549-count-distinct-numbers-on-board) |
 | [2562-find-the-array-concatenation-value](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2562-find-the-array-concatenation-value) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2696-minimum-string-length-after-removing-substrings) |
