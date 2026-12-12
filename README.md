@@ -88,6 +88,7 @@
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3884-first-matching-character-from-both-ends) |
+| [3955-valid-binary-strings-with-cost-limit](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3955-valid-binary-strings-with-cost-limit) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3983-subsequence-after-one-replacement) |
 ## Tree
@@ -830,6 +831,7 @@
 | [0797-all-paths-from-source-to-target](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0797-all-paths-from-source-to-target) |
 | [0967-numbers-with-same-consecutive-differences](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0967-numbers-with-same-consecutive-differences) |
 | [1096-brace-expansion-ii](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/1096-brace-expansion-ii) |
+| [3955-valid-binary-strings-with-cost-limit](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3955-valid-binary-strings-with-cost-limit) |
 ## Stack
 |  |
 | ------- |
@@ -1121,6 +1123,7 @@
 | [3546-equal-sum-grid-partition-i](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3546-equal-sum-grid-partition-i) |
 | [3566-partition-array-into-two-equal-product-subsets](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3566-partition-array-into-two-equal-product-subsets) |
 | [3886-sum-of-sortable-integers](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3886-sum-of-sortable-integers) |
+| [3955-valid-binary-strings-with-cost-limit](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3955-valid-binary-strings-with-cost-limit) |
 ## Simulation
 |  |
 | ------- |
@@ -1257,6 +1260,7 @@
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3882-minimum-xor-path-in-a-grid) |
+| [3955-valid-binary-strings-with-cost-limit](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3955-valid-binary-strings-with-cost-limit) |
 ## Reservoir Sampling
 |  |
 | ------- |
