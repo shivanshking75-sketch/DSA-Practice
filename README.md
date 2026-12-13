@@ -436,6 +436,7 @@
 | [3267-count-almost-equal-pairs-ii](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3267-count-almost-equal-pairs-ii) |
 | [3285-find-indices-of-stable-mountains](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3285-find-indices-of-stable-mountains) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3286-find-a-safe-walk-through-a-grid) |
+| [3287-find-the-maximum-sequence-value-of-array](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3287-find-the-maximum-sequence-value-of-array) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3364-minimum-positive-sum-subarray](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3364-minimum-positive-sum-subarray) |
 | [3375-minimum-operations-to-make-array-values-equal-to-k](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3375-minimum-operations-to-make-array-values-equal-to-k) |
@@ -726,6 +727,7 @@
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3287-find-the-maximum-sequence-value-of-array](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3287-find-the-maximum-sequence-value-of-array) |
 | [3388-count-beautiful-splits-in-an-array](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3388-count-beautiful-splits-in-an-array) |
 | [3458-select-k-disjoint-special-substrings](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3458-select-k-disjoint-special-substrings) |
 | [3459-length-of-longest-v-shaped-diagonal-segment](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3459-length-of-longest-v-shaped-diagonal-segment) |
@@ -1262,6 +1264,7 @@
 | [2546-apply-bitwise-operations-to-make-strings-equal](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2546-apply-bitwise-operations-to-make-strings-equal) |
 | [2568-minimum-impossible-or](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2568-minimum-impossible-or) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3287-find-the-maximum-sequence-value-of-array](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3287-find-the-maximum-sequence-value-of-array) |
 | [3566-partition-array-into-two-equal-product-subsets](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3566-partition-array-into-two-equal-product-subsets) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
