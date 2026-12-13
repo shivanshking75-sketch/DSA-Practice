@@ -433,6 +433,7 @@
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3266-final-array-state-after-k-multiplication-operations-ii](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3266-final-array-state-after-k-multiplication-operations-ii) |
 | [3267-count-almost-equal-pairs-ii](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3267-count-almost-equal-pairs-ii) |
+| [3285-find-indices-of-stable-mountains](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3285-find-indices-of-stable-mountains) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3364-minimum-positive-sum-subarray](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3364-minimum-positive-sum-subarray) |
 | [3375-minimum-operations-to-make-array-values-equal-to-k](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3375-minimum-operations-to-make-array-values-equal-to-k) |
