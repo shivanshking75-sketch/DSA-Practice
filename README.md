@@ -437,6 +437,7 @@
 | [3285-find-indices-of-stable-mountains](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3285-find-indices-of-stable-mountains) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3287-find-the-maximum-sequence-value-of-array](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3287-find-the-maximum-sequence-value-of-array) |
+| [3288-length-of-the-longest-increasing-path](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3288-length-of-the-longest-increasing-path) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3364-minimum-positive-sum-subarray](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3364-minimum-positive-sum-subarray) |
 | [3375-minimum-operations-to-make-array-values-equal-to-k](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3375-minimum-operations-to-make-array-values-equal-to-k) |
@@ -584,6 +585,7 @@
 | [2333-minimum-sum-of-squared-difference](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2576-find-the-maximum-number-of-marked-indices](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2576-find-the-maximum-number-of-marked-indices) |
 | [2589-minimum-time-to-complete-all-tasks](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2589-minimum-time-to-complete-all-tasks) |
+| [3288-length-of-the-longest-increasing-path](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3288-length-of-the-longest-increasing-path) |
 | [3453-separate-squares-i](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3453-separate-squares-i) |
 | [3934-smallest-unique-subarray](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3934-smallest-unique-subarray) |
 ## Sliding Window
@@ -671,6 +673,7 @@
 | [0300-longest-increasing-subsequence](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0300-longest-increasing-subsequence) |
 | [0334-increasing-triplet-subsequence](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0334-increasing-triplet-subsequence) |
 | [0354-russian-doll-envelopes](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0354-russian-doll-envelopes) |
+| [3288-length-of-the-longest-increasing-path](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3288-length-of-the-longest-increasing-path) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -908,6 +911,7 @@
 | [2784-check-if-array-is-good](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2784-check-if-array-is-good) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3267-count-almost-equal-pairs-ii](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3267-count-almost-equal-pairs-ii) |
+| [3288-length-of-the-longest-increasing-path](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3288-length-of-the-longest-increasing-path) |
 | [3457-eat-pizzas](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3457-eat-pizzas) |
 | [3458-select-k-disjoint-special-substrings](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3458-select-k-disjoint-special-substrings) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
