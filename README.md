@@ -292,6 +292,7 @@
 | [0204-count-primes](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0204-count-primes) |
 | [0212-word-search-ii](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0212-word-search-ii) |
 | [0216-combination-sum-iii](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0216-combination-sum-iii) |
+| [0217-contains-duplicate](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0217-contains-duplicate) |
 | [0218-the-skyline-problem](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0218-the-skyline-problem) |
 | [0221-maximal-square](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0221-maximal-square) |
 | [0239-sliding-window-maximum](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0239-sliding-window-maximum) |
@@ -499,6 +500,7 @@
 | [0149-max-points-on-a-line](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0149-max-points-on-a-line) |
 | [0160-intersection-of-two-linked-lists](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0160-intersection-of-two-linked-lists) |
 | [0166-fraction-to-recurring-decimal](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0166-fraction-to-recurring-decimal) |
+| [0217-contains-duplicate](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0217-contains-duplicate) |
 | [0290-word-pattern](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0290-word-pattern) |
 | [0299-bulls-and-cows](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0299-bulls-and-cows) |
 | [0336-palindrome-pairs](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0336-palindrome-pairs) |
@@ -901,6 +903,7 @@
 |  |
 | ------- |
 | [0179-largest-number](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0179-largest-number) |
+| [0217-contains-duplicate](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0217-contains-duplicate) |
 | [0218-the-skyline-problem](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0218-the-skyline-problem) |
 | [0295-find-median-from-data-stream](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0295-find-median-from-data-stream) |
 | [0354-russian-doll-envelopes](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0354-russian-doll-envelopes) |
