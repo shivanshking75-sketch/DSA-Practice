@@ -432,6 +432,7 @@
 | [2562-find-the-array-concatenation-value](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2562-find-the-array-concatenation-value) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2568-minimum-impossible-or](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2568-minimum-impossible-or) |
+| [2572-count-the-number-of-square-free-subsets](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2572-count-the-number-of-square-free-subsets) |
 | [2574-left-and-right-sum-differences](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2574-left-and-right-sum-differences) |
 | [2576-find-the-maximum-number-of-marked-indices](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2576-find-the-maximum-number-of-marked-indices) |
 | [2589-minimum-time-to-complete-all-tasks](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2589-minimum-time-to-complete-all-tasks) |
@@ -752,6 +753,7 @@
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [2572-count-the-number-of-square-free-subsets](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2572-count-the-number-of-square-free-subsets) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3287-find-the-maximum-sequence-value-of-array](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3287-find-the-maximum-sequence-value-of-array) |
@@ -832,6 +834,7 @@
 | [2235-add-two-integers](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2235-add-two-integers) |
 | [2409-count-days-spent-together](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2409-count-days-spent-together) |
 | [2549-count-distinct-numbers-on-board](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2549-count-distinct-numbers-on-board) |
+| [2572-count-the-number-of-square-free-subsets](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2572-count-the-number-of-square-free-subsets) |
 | [2579-count-total-number-of-colored-cells](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2579-count-total-number-of-colored-cells) |
 | [2591-distribute-money-to-maximum-children](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2591-distribute-money-to-maximum-children) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
@@ -1213,6 +1216,7 @@
 | [0258-add-digits](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0258-add-digits) |
 | [1201-ugly-number-iii](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/1201-ugly-number-iii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2572-count-the-number-of-square-free-subsets](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2572-count-the-number-of-square-free-subsets) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Euclidean Algorithm
 |  |
@@ -1301,6 +1305,7 @@
 | [1125-smallest-sufficient-team](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/1125-smallest-sufficient-team) |
 | [2546-apply-bitwise-operations-to-make-strings-equal](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2546-apply-bitwise-operations-to-make-strings-equal) |
 | [2568-minimum-impossible-or](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2568-minimum-impossible-or) |
+| [2572-count-the-number-of-square-free-subsets](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2572-count-the-number-of-square-free-subsets) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3287-find-the-maximum-sequence-value-of-array](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3287-find-the-maximum-sequence-value-of-array) |
 | [3566-partition-array-into-two-equal-product-subsets](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3566-partition-array-into-two-equal-product-subsets) |
@@ -1505,6 +1510,7 @@
 | ------- |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [1125-smallest-sufficient-team](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/1125-smallest-sufficient-team) |
+| [2572-count-the-number-of-square-free-subsets](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2572-count-the-number-of-square-free-subsets) |
 ## DP on Trees
 |  |
 | ------- |
