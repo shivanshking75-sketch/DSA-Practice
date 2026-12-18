@@ -471,6 +471,7 @@
 | [3459-length-of-longest-v-shaped-diagonal-segment](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3459-length-of-longest-v-shaped-diagonal-segment) |
 | [3483-unique-3-digit-even-numbers](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3483-unique-3-digit-even-numbers) |
 | [3489-zero-array-transformation-iv](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3489-zero-array-transformation-iv) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3525-find-x-value-of-array-ii) |
@@ -648,6 +649,7 @@
 | [2256-minimum-average-difference](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2256-minimum-average-difference) |
 | [2574-left-and-right-sum-differences](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2574-left-and-right-sum-differences) |
 | [3364-minimum-positive-sum-subarray](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3364-minimum-positive-sum-subarray) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3546-equal-sum-grid-partition-i](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3546-equal-sum-grid-partition-i) |
 | [3699-number-of-zigzag-arrays-i](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3699-number-of-zigzag-arrays-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3739-count-subarrays-with-majority-element-ii) |
@@ -770,6 +772,7 @@
 | [3459-length-of-longest-v-shaped-diagonal-segment](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3459-length-of-longest-v-shaped-diagonal-segment) |
 | [3489-zero-array-transformation-iv](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3489-zero-array-transformation-iv) |
 | [3490-count-beautiful-numbers](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3490-count-beautiful-numbers) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3524-find-x-value-of-array-i) |
 | [3665-twisted-mirror-path-count](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3665-twisted-mirror-path-count) |
@@ -1641,4 +1644,8 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0239-sliding-window-maximum) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
