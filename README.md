@@ -444,6 +444,7 @@
 | [2576-find-the-maximum-number-of-marked-indices](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2576-find-the-maximum-number-of-marked-indices) |
 | [2577-minimum-time-to-visit-a-cell-in-a-grid](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2577-minimum-time-to-visit-a-cell-in-a-grid) |
 | [2589-minimum-time-to-complete-all-tasks](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2589-minimum-time-to-complete-all-tasks) |
+| [2598-smallest-missing-non-negative-integer-after-operations](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2598-smallest-missing-non-negative-integer-after-operations) |
 | [2747-count-zero-request-servers](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2747-count-zero-request-servers) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2784-check-if-array-is-good](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2784-check-if-array-is-good) |
@@ -558,6 +559,7 @@
 | [2301-match-substring-after-replacement](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2301-match-substring-after-replacement) |
 | [2549-count-distinct-numbers-on-board](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2549-count-distinct-numbers-on-board) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
+| [2598-smallest-missing-non-negative-integer-after-operations](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2598-smallest-missing-non-negative-integer-after-operations) |
 | [2747-count-zero-request-servers](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2747-count-zero-request-servers) |
 | [2784-check-if-array-is-good](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2784-check-if-array-is-good) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -690,6 +692,7 @@
 | [2576-find-the-maximum-number-of-marked-indices](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2576-find-the-maximum-number-of-marked-indices) |
 | [2589-minimum-time-to-complete-all-tasks](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2589-minimum-time-to-complete-all-tasks) |
 | [2591-distribute-money-to-maximum-children](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2591-distribute-money-to-maximum-children) |
+| [2598-smallest-missing-non-negative-integer-after-operations](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2598-smallest-missing-non-negative-integer-after-operations) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3457-eat-pizzas](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3457-eat-pizzas) |
 | [3458-select-k-disjoint-special-substrings](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3458-select-k-disjoint-special-substrings) |
@@ -852,6 +855,7 @@
 | [2572-count-the-number-of-square-free-subsets](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2572-count-the-number-of-square-free-subsets) |
 | [2579-count-total-number-of-colored-cells](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2579-count-total-number-of-colored-cells) |
 | [2591-distribute-money-to-maximum-children](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2591-distribute-money-to-maximum-children) |
+| [2598-smallest-missing-non-negative-integer-after-operations](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2598-smallest-missing-non-negative-integer-after-operations) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3345-smallest-divisible-digit-product-i) |
