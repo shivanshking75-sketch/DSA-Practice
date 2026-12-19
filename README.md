@@ -446,6 +446,7 @@
 | [2576-find-the-maximum-number-of-marked-indices](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2576-find-the-maximum-number-of-marked-indices) |
 | [2577-minimum-time-to-visit-a-cell-in-a-grid](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2577-minimum-time-to-visit-a-cell-in-a-grid) |
 | [2589-minimum-time-to-complete-all-tasks](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2589-minimum-time-to-complete-all-tasks) |
+| [2593-find-score-of-an-array-after-marking-all-elements](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2593-find-score-of-an-array-after-marking-all-elements) |
 | [2598-smallest-missing-non-negative-integer-after-operations](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2598-smallest-missing-non-negative-integer-after-operations) |
 | [2747-count-zero-request-servers](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2747-count-zero-request-servers) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -561,6 +562,7 @@
 | [2301-match-substring-after-replacement](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2301-match-substring-after-replacement) |
 | [2549-count-distinct-numbers-on-board](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2549-count-distinct-numbers-on-board) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
+| [2593-find-score-of-an-array-after-marking-all-elements](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2593-find-score-of-an-array-after-marking-all-elements) |
 | [2598-smallest-missing-non-negative-integer-after-operations](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2598-smallest-missing-non-negative-integer-after-operations) |
 | [2747-count-zero-request-servers](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2747-count-zero-request-servers) |
 | [2784-check-if-array-is-good](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2784-check-if-array-is-good) |
@@ -962,6 +964,7 @@
 | [2567-minimum-score-by-changing-two-elements](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2576-find-the-maximum-number-of-marked-indices](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2576-find-the-maximum-number-of-marked-indices) |
 | [2589-minimum-time-to-complete-all-tasks](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2589-minimum-time-to-complete-all-tasks) |
+| [2593-find-score-of-an-array-after-marking-all-elements](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2593-find-score-of-an-array-after-marking-all-elements) |
 | [2747-count-zero-request-servers](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2747-count-zero-request-servers) |
 | [2784-check-if-array-is-good](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2784-check-if-array-is-good) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -1146,6 +1149,7 @@
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2577-minimum-time-to-visit-a-cell-in-a-grid](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2577-minimum-time-to-visit-a-cell-in-a-grid) |
+| [2593-find-score-of-an-array-after-marking-all-elements](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2593-find-score-of-an-array-after-marking-all-elements) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3266-final-array-state-after-k-multiplication-operations-ii](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3266-final-array-state-after-k-multiplication-operations-ii) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3286-find-a-safe-walk-through-a-grid) |
@@ -1218,6 +1222,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [2549-count-distinct-numbers-on-board](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2549-count-distinct-numbers-on-board) |
 | [2562-find-the-array-concatenation-value](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2562-find-the-array-concatenation-value) |
+| [2593-find-score-of-an-array-after-marking-all-elements](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2593-find-score-of-an-array-after-marking-all-elements) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3248-snake-in-matrix](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3248-snake-in-matrix) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
