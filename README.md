@@ -429,6 +429,7 @@
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2104-sum-of-subarray-ranges) |
 | [2202-maximize-the-topmost-element-after-k-moves](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2202-maximize-the-topmost-element-after-k-moves) |
 | [2256-minimum-average-difference](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
@@ -921,6 +922,7 @@
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2104-sum-of-subarray-ranges) |
 | [2589-minimum-time-to-complete-all-tasks](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2589-minimum-time-to-complete-all-tasks) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -1421,6 +1423,7 @@
 | [0316-remove-duplicate-letters](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0316-remove-duplicate-letters) |
 | [0402-remove-k-digits](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0496-next-greater-element-i) |
+| [2104-sum-of-subarray-ranges](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Iterator
 |  |
