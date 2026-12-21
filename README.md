@@ -82,6 +82,7 @@
 | [2243-calculate-digit-sum-of-a-string](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2409-count-days-spent-together) |
+| [2446-determine-if-two-events-have-conflict](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2446-determine-if-two-events-have-conflict) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2546-apply-bitwise-operations-to-make-strings-equal](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2546-apply-bitwise-operations-to-make-strings-equal) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2696-minimum-string-length-after-removing-substrings) |
@@ -437,6 +438,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2446-determine-if-two-events-have-conflict](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2446-determine-if-two-events-have-conflict) |
 | [2448-minimum-cost-to-make-array-equal](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2448-minimum-cost-to-make-array-equal) |
 | [2549-count-distinct-numbers-on-board](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2549-count-distinct-numbers-on-board) |
 | [2562-find-the-array-concatenation-value](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2562-find-the-array-concatenation-value) |
