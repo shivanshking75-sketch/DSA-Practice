@@ -824,6 +824,7 @@
 | [0279-perfect-squares](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0279-perfect-squares) |
 | [0282-expression-add-operators](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0282-expression-add-operators) |
 | [0313-super-ugly-number](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0313-super-ugly-number) |
+| [0319-bulb-switcher](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0319-bulb-switcher) |
 | [0335-self-crossing](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0335-self-crossing) |
 | [0365-water-and-jug-problem](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0365-water-and-jug-problem) |
 | [0368-largest-divisible-subset](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0368-largest-divisible-subset) |
@@ -1605,6 +1606,7 @@
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/1025-divisor-game) |
 | [2568-minimum-impossible-or](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2568-minimum-impossible-or) |
 ## Impartial Game
