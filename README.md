@@ -90,6 +90,7 @@
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3248-snake-in-matrix](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3248-snake-in-matrix) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3458-select-k-disjoint-special-substrings](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3458-select-k-disjoint-special-substrings) |
@@ -717,6 +718,7 @@
 | [2591-distribute-money-to-maximum-children](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2591-distribute-money-to-maximum-children) |
 | [2598-smallest-missing-non-negative-integer-after-operations](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2598-smallest-missing-non-negative-integer-after-operations) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3457-eat-pizzas](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3457-eat-pizzas) |
 | [3458-select-k-disjoint-special-substrings](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3458-select-k-disjoint-special-substrings) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -886,6 +888,7 @@
 | [2579-count-total-number-of-colored-cells](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2579-count-total-number-of-colored-cells) |
 | [2591-distribute-money-to-maximum-children](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2591-distribute-money-to-maximum-children) |
 | [2598-smallest-missing-non-negative-integer-after-operations](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2598-smallest-missing-non-negative-integer-after-operations) |
+| [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3345-smallest-divisible-digit-product-i) |
