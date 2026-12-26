@@ -96,6 +96,7 @@
 | [3458-select-k-disjoint-special-substrings](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3458-select-k-disjoint-special-substrings) |
 | [3498-reverse-degree-of-a-string](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3498-reverse-degree-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3557-find-maximum-number-of-non-intersecting-substrings](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3557-find-maximum-number-of-non-intersecting-substrings) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3863-minimum-operations-to-sort-a-string) |
@@ -593,6 +594,7 @@
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3557-find-maximum-number-of-non-intersecting-substrings](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3557-find-maximum-number-of-non-intersecting-substrings) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [3842-toggle-light-bulbs](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3934-smallest-unique-subarray) |
@@ -724,6 +726,7 @@
 | [3457-eat-pizzas](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3457-eat-pizzas) |
 | [3458-select-k-disjoint-special-substrings](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3458-select-k-disjoint-special-substrings) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3557-find-maximum-number-of-non-intersecting-substrings](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3557-find-maximum-number-of-non-intersecting-substrings) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -811,6 +814,7 @@
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3524-find-x-value-of-array-i) |
+| [3557-find-maximum-number-of-non-intersecting-substrings](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3557-find-maximum-number-of-non-intersecting-substrings) |
 | [3665-twisted-mirror-path-count](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3693-climbing-stairs-ii) |
 | [3699-number-of-zigzag-arrays-i](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3699-number-of-zigzag-arrays-i) |
