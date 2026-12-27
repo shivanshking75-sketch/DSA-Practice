@@ -507,6 +507,7 @@
 | [3665-twisted-mirror-path-count](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3693-climbing-stairs-ii) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3731-find-missing-elements](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -596,6 +597,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3557-find-maximum-number-of-non-intersecting-substrings](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3557-find-maximum-number-of-non-intersecting-substrings) |
+| [3731-find-missing-elements](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3731-find-missing-elements) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [3842-toggle-light-bulbs](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3934-smallest-unique-subarray) |
@@ -1017,6 +1019,7 @@
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3567-minimum-absolute-difference-in-sliding-submatrix](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3567-minimum-absolute-difference-in-sliding-submatrix) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3731-find-missing-elements](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3842-toggle-light-bulbs](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3842-toggle-light-bulbs) |
 | [3886-sum-of-sortable-integers](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3886-sum-of-sortable-integers) |
