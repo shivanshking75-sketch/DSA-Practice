@@ -469,6 +469,7 @@
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
+| [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3245-alternating-groups-iii](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3245-alternating-groups-iii) |
@@ -588,6 +589,7 @@
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
+| [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3267-count-almost-equal-pairs-ii](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3267-count-almost-equal-pairs-ii) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -1012,6 +1014,7 @@
 | [2593-find-score-of-an-array-after-marking-all-elements](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2593-find-score-of-an-array-after-marking-all-elements) |
 | [2747-count-zero-request-servers](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2747-count-zero-request-servers) |
 | [2784-check-if-array-is-good](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2784-check-if-array-is-good) |
+| [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3267-count-almost-equal-pairs-ii](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3267-count-almost-equal-pairs-ii) |
 | [3288-length-of-the-longest-increasing-path](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3288-length-of-the-longest-increasing-path) |
