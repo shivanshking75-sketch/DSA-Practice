@@ -498,6 +498,7 @@
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3525-find-x-value-of-array-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3546-equal-sum-grid-partition-i](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3546-equal-sum-grid-partition-i) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -821,6 +822,7 @@
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3524-find-x-value-of-array-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3557-find-maximum-number-of-non-intersecting-substrings](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3557-find-maximum-number-of-non-intersecting-substrings) |
 | [3665-twisted-mirror-path-count](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3693-climbing-stairs-ii) |
@@ -1399,6 +1401,7 @@
 | [2572-count-the-number-of-square-free-subsets](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2572-count-the-number-of-square-free-subsets) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3287-find-the-maximum-sequence-value-of-array](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3287-find-the-maximum-sequence-value-of-array) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3566-partition-array-into-two-equal-product-subsets](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3566-partition-array-into-two-equal-product-subsets) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -1433,6 +1436,7 @@
 | [2097-valid-arrangement-of-pairs](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2097-valid-arrangement-of-pairs) |
 | [2577-minimum-time-to-visit-a-cell-in-a-grid](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2577-minimum-time-to-visit-a-cell-in-a-grid) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3286-find-a-safe-walk-through-a-grid) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 |  |
@@ -1474,6 +1478,7 @@
 |  |
 | ------- |
 | [0310-minimum-height-trees](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0310-minimum-height-trees) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -1607,6 +1612,7 @@
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [1125-smallest-sufficient-team](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/1125-smallest-sufficient-team) |
 | [2572-count-the-number-of-square-free-subsets](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2572-count-the-number-of-square-free-subsets) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## DP on Trees
 |  |
 | ------- |
