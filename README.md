@@ -470,6 +470,7 @@
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
+| [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3245-alternating-groups-iii](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3245-alternating-groups-iii) |
@@ -1400,6 +1401,7 @@
 | [2568-minimum-impossible-or](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2568-minimum-impossible-or) |
 | [2572-count-the-number-of-square-free-subsets](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2572-count-the-number-of-square-free-subsets) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
 | [3287-find-the-maximum-sequence-value-of-array](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3287-find-the-maximum-sequence-value-of-array) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3566-partition-array-into-two-equal-product-subsets](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3566-partition-array-into-two-equal-product-subsets) |
