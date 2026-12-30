@@ -76,6 +76,7 @@
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/1945-sum-of-digits-of-string-after-convert) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -438,6 +439,7 @@
 | [1993-operations-on-tree](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/1993-operations-on-tree) |
 | [1995-count-special-quadruplets](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/1995-count-special-quadruplets) |
 | [1997-first-day-where-you-have-been-in-all-the-rooms](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/1997-first-day-where-you-have-been-in-all-the-rooms) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2097-valid-arrangement-of-pairs) |
@@ -579,6 +581,7 @@
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1993-operations-on-tree](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/1993-operations-on-tree) |
 | [1995-count-special-quadruplets](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/1995-count-special-quadruplets) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2301-match-substring-after-replacement) |
@@ -1374,6 +1377,7 @@
 | [0884-uncommon-words-from-two-sentences](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1189-maximum-number-of-balloons](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/1189-maximum-number-of-balloons) |
 | [1267-count-servers-that-communicate](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/1267-count-servers-that-communicate) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3267-count-almost-equal-pairs-ii](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3267-count-almost-equal-pairs-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Bit Manipulation
