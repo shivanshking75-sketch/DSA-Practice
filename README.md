@@ -93,6 +93,7 @@
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3248-snake-in-matrix](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3248-snake-in-matrix) |
+| [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3458-select-k-disjoint-special-substrings](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3458-select-k-disjoint-special-substrings) |
 | [3498-reverse-degree-of-a-string](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3498-reverse-degree-of-a-string) |
@@ -738,6 +739,7 @@
 | [2598-smallest-missing-non-negative-integer-after-operations](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2598-smallest-missing-non-negative-integer-after-operations) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
+| [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3457-eat-pizzas](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3457-eat-pizzas) |
 | [3458-select-k-disjoint-special-substrings](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3458-select-k-disjoint-special-substrings) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -821,6 +823,7 @@
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3287-find-the-maximum-sequence-value-of-array](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3287-find-the-maximum-sequence-value-of-array) |
+| [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3388-count-beautiful-splits-in-an-array](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3388-count-beautiful-splits-in-an-array) |
 | [3458-select-k-disjoint-special-substrings](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3458-select-k-disjoint-special-substrings) |
 | [3459-length-of-longest-v-shaped-diagonal-segment](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3459-length-of-longest-v-shaped-diagonal-segment) |
@@ -1142,6 +1145,7 @@
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2576-find-the-maximum-number-of-marked-indices](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2576-find-the-maximum-number-of-marked-indices) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3884-first-matching-character-from-both-ends](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/3983-subsequence-after-one-replacement) |
 ## Combinatorics
