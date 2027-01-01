@@ -621,6 +621,7 @@
 | [0162-find-peak-element](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0162-find-peak-element) |
 | [0222-count-complete-tree-nodes](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0222-count-complete-tree-nodes) |
 | [0275-h-index-ii](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0275-h-index-ii) |
+| [0278-first-bad-version](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0300-longest-increasing-subsequence) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0315-count-of-smaller-numbers-after-self) |
@@ -1750,4 +1751,8 @@
 |  |
 | ------- |
 | [1568-minimum-number-of-days-to-disconnect-island](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/1568-minimum-number-of-days-to-disconnect-island) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/shivanshking75-sketch/DSA-Practice/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
